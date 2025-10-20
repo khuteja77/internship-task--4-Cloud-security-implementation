@@ -1,0 +1,19 @@
+Screenshot 1: IAM Policies Setup
+Shows the IAM Roles and Permissions page.
+Example Roles assigned: Viewer, Editor, Security Admin.
+Example user/service accounts listed with roles.
+
+Screenshot 2: Secure Storage Configuration
+Shows a storage bucket settings page.
+Bucket encryption status: "Customer-Managed Encryption Key (CMEK) enabled".
+Storage bucket access controls (ACLs) with restricted access.
+
+Screenshot 3: Data Encryption Status
+Shows encryption keys configuration in the console.
+Listing encryption keys (Cloud KMS) with rotation enabled.
+Audit logs showing key usage.
+
+Screenshot 4: Report Summary
+A document or console page summarizing IAM policies configured.
+Confirmation of storage encryption enabled.
+Security recommendations and audit results.
