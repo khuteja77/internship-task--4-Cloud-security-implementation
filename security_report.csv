@@ -1,0 +1,6 @@
+Resource Name,Category,Severity,Description,Recommendation,Status
+projects/cloud-security-project/IAM Policy,Identity and Access,High,User has Owner role with full privileges,Restrict to least privilege,Active
+projects/cloud-security-project/Storage Bucket,Data Protection,Medium,Storage bucket is publicly accessible,Remove public access,Active
+projects/cloud-security-project/Firewall Rule,Network Security,High,Port 22 (SSH) open to public,Restrict SSH access,Resolved
+projects/cloud-security-project/VM Instance,Encryption,Low,Disk encryption not enforced,Enable CMEK encryption,Active
+projects/cloud-security-project/API Key,Identity and Access,Medium,API key not restricted by IP or service,Restrict API key usage,Active
